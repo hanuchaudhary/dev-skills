@@ -56,6 +56,16 @@ From everygen.ai's icons (home, folder, video, image, MCP) and this app's `apps/
 
 Flat shapes on a gradient were rejected twice, so keep the bevel.
 
+## More from everygen.ai's tool icons
+
+Look at them again on everygen.ai when a request needs more range. What they do beyond the basics:
+
+- **Frosted layers:** a second shape at `opacity='.5'` to `.7` behind or across the main one (two people, stacked film frames, timeline bars).
+- **Tilt:** tools held at an angle (megaphone, pen, eraser) read as objects rather than symbols. Use `transform='rotate(-30 12 12)'`.
+- **Small accents:** two or three short marks or dots next to the object (megaphone rays, eraser crumbs). Drop them if they vanish at 20px.
+- **Thick rounded lines:** pen, microphone stand and download tray are fat strokes with round caps, 2 to 2.6 wide here.
+- **Graphite tile:** a dark grey `color` pair such as `#55575E`/`#2F3136` gives a quiet option for editor-like tools.
+
 ## Applying a pick in this app
 
 In `app-icon.tsx`, set the icon's `TILES` entry and, if the shape changed, its `glyphs` entry. Glossy needs `gloss: true`:
