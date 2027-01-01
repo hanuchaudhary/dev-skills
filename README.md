@@ -1,17 +1,30 @@
 # dev-skills
 
-Claude Code skills, grouped by category. Copy a folder into `~/.claude/skills/` or a project's `.claude/skills/` to use it.
+Claude Code skills, grouped by category.
 
 | Folder | Skill | What it makes |
 |---|---|---|
 | [`icons/`](icons) | [`playful-icons`](icons/playful-icons) | Glossy app icons in light, dark and colour |
 | [`video-editing/`](video-editing) | [`graphic-shapes-video`](video-editing/graphic-shapes-video) | Launch films, intro videos and logo reveals from flat 2D shapes |
 
-Copy the skill's own folder, not its category folder. For example:
+## Install
+
+Choose from all the skills:
 
 ```bash
-cp -R video-editing/graphic-shapes-video ~/.claude/skills/
+npx skills add hanuchaudhary/dev-skills
 ```
+
+Or install one by name:
+
+```bash
+npx skills add hanuchaudhary/dev-skills --skill graphic-shapes-video
+npx skills add hanuchaudhary/dev-skills --skill playful-icons
+```
+
+Add `-g` to install for all your projects instead of only the current one. Run `npx skills update` to get later changes.
+
+To install by hand, copy the skill's own folder, not its category folder, into `~/.claude/skills/` or a project's `.claude/skills/`.
 
 ## graphic-shapes-video: example
 
